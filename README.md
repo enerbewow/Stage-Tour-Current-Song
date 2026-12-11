@@ -26,6 +26,7 @@ Use it as an Automatic Scene Switcher. Download [Advanced Scene Switcher](https:
 8. Duplicate this Macro and Rename it.
 9. Edit the If condition to: ^(?!\s*$).+
 10.Done.
+   
 For More help, Follow this video: https://www.youtube.com/watch?v=xYpbDfqO8gg
 
 When a Song starts you will see it in the currentsong.txt and it should automaticly switch scenes. 
