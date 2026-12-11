@@ -1,0 +1,11 @@
+# currentsong settings
+# Type paths exactly as they appear in Explorer, no quotes or escaping needed.
+# Lines starting with # are ignored.
+
+# Folder that contains Player.log (you can also put the full path to the .log file).
+# Leave empty to use the default for the current Windows user:
+#   %USERPROFILE%\AppData\LocalLow\RedOctane Games\Stage Tour
+playerLogFolder=
+
+# Folder where currentsong.txt is written. Leave empty to use the same folder as this script.
+outputFolder=
