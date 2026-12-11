@@ -25,7 +25,7 @@ Use it as an Automatic Scene Switcher. Download [Advanced Scene Switcher](https:
 7. Switch Scene with Switch Program to Scene with name Main <Your Scene Name>
 8. Duplicate this Macro and Rename it.
 9. Edit the If condition to: ^(?!\s*$).+
-10.Done.
+10. Done.
    
 For More help, Follow this video: https://www.youtube.com/watch?v=xYpbDfqO8gg
 
